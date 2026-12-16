@@ -1,5 +1,11 @@
 # Clockwork Conservatory — Spot the Difference
 
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/k1ubbh0ppers/clockwork-conservatory-spot-difference/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/k1ubbh0ppers/clockwork-conservatory-spot-difference/reward.svg)
+
+Entered in the make.fun bounty [Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400).
+
 Eight glasshouse wings of brass and leaf, each pictured twice: once true,
 once with clockwork faults wound in. Find every difference before the gears
 run down.
